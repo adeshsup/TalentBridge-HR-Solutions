@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Talent Bridge HR Solutions</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f5f7fb;
+    color:#222;
+}
+
+/* HEADER */
+
+header{
+    width:100%;
+    background:#0B2C6A;
+    padding:18px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    color:#fff;
+    font-size:28px;
+    font-weight:700;
+}
+
+nav a{
+    color:#fff;
+    text-decoration:none;
+    margin-left:25px;
+    font-size:16px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#00c3ff;
+}
+
+/* HERO SECTION */
+
+.hero{
+    width:100%;
+    min-height:90vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:linear-gradient(rgba(11,44,106,0.8),rgba(11,44,106,0.8)),
+    url('https://images.unsplash.com/photo-1521737604893-d14cc237f11d?q=80&w=1400') center/cover;
+    color:#fff;
+    padding:40px;
+}
+
+.hero-content h1{
+    font-size:60px;
+    margin-bottom:20px;
+}
+
+.hero-content p{
+    font-size:20px;
+    margin-bottom:30px;
+}
+
+.hero-buttons button{
+    padding:15px 35px;
+    border:none;
+    border-radius:8px;
+    margin:10px;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.apply-btn{
+    background:#00c3ff;
+    color:#fff;
+}
+
+.partner-btn{
+    background:#fff;
+    color:#0B2C6A;
+}
+
+.hero-buttons button:hover{
+    transform:translateY(-3px);
+}
+
+/* SERVICES */
+
+.services{
+    padding:80px 8%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.section-title h2{
+    font-size:42px;
+    color:#0B2C6A;
+}
+
+.service-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.service-card{
+    background:#fff;
+    padding:35px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.service-card:hover{
+    transform:translateY(-10px);
+}
+
+.service-card h3{
+    margin-bottom:15px;
+    color:#0B2C6A;
+}
+
+/* PORTALS */
+
+.portals{
+    padding:80px 8%;
+    background:#eef3ff;
+}
+
+.portal-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+}
+
+.portal-card{
+    background:#fff;
+    padding:40px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+.portal-card h3{
+    color:#0B2C6A;
+    margin-bottom:20px;
+}
+
+.portal-card ul{
+    list-style:none;
+    margin-bottom:25px;
+}
+
+.portal-card ul li{
+    margin:10px 0;
+}
+
+.portal-card button{
+    background:#0B2C6A;
+    color:#fff;
+    border:none;
+    padding:12px 30px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+/* ABOUT */
+
+.about{
+    padding:80px 8%;
+    display:flex;
+    flex-wrap:wrap;
+    align-items:center;
+    gap:50px;
+}
+
+.about-text{
+    flex:1;
+}
+
+.about-text h2{
+    font-size:42px;
+    color:#0B2C6A;
+    margin-bottom:20px;
+}
+
+.about-text p{
+    line-height:1.8;
+}
+
+.about-image{
+    flex:1;
+}
+
+.about-image img{
+    width:100%;
+    border-radius:20px;
+}
+
+/* CONTACT */
+
+.contact{
+    padding:80px 8%;
+    background:#0B2C6A;
+    color:#fff;
+}
+
+.contact-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:40px;
+}
+
+.contact-box h3{
+    margin-bottom:20px;
+}
+
+.contact-box p{
+    margin-bottom:10px;
+}
+
+/* FOOTER */
+
+footer{
+    background:#061737;
+    color:#fff;
+    text-align:center;
+    padding:20px;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.hero-content h1{
+    font-size:40px;
+}
+
+nav{
+    display:none;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+<div class="logo">
+Talent Bridge HR
+</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Services</a>
+<a href="#">Employee Portal</a>
+<a href="#">Partner Portal</a>
+<a href="#">About</a>
+<a href="#">Contact</a>
+</nav>
+
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>
+Talent Bridge HR Solutions Pvt. Ltd.
+</h1>
+
+<p>
+Professional Recruitment & HR Management Services
+</p>
+
+<div class="hero-buttons">
+
+<button class="apply-btn">
+Apply Job
+</button>
+
+<button class="partner-btn">
+Partner With Us
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- SERVICES -->
+
+<section class="services">
+
+<div class="section-title">
+<h2>Our Services</h2>
+</div>
+
+<div class="service-grid">
+
+<div class="service-card">
+<h3>Recruitment Services</h3>
+<p>Professional hiring solutions for companies and organizations.</p>
+</div>
+
+<div class="service-card">
+<h3>Banking Jobs</h3>
+<p>Private bank recruitment and staffing support.</p>
+</div>
+
+<div class="service-card">
+<h3>BPO Hiring</h3>
+<p>Bulk hiring support for BPO and call center industries.</p>
+</div>
+
+<div class="service-card">
+<h3>Warehouse Staffing</h3>
+<p>Reliable manpower supply for logistics and warehouse sectors.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- PORTALS -->
+
+<section class="portals">
+
+<div class="section-title">
+<h2>Management Portals</h2>
+</div>
+
+<div class="portal-grid">
+
+<div class="portal-card">
+
+<h3>Employee Portal</h3>
+
+<ul>
+<li>Attendance</li>
+<li>Salary Slip</li>
+<li>Upload Documents</li>
+<li>Joining Letter</li>
+<li>Leave Apply</li>
+</ul>
+
+<button>
+Employee Login
+</button>
+
+</div>
+
+<div class="portal-card">
+
+<h3>Partner Company Portal</h3>
+
+<ul>
+<li>Hiring Requirement</li>
+<li>Candidate Tracking</li>
+<li>Interview Update</li>
+<li>Joining Confirmation</li>
+</ul>
+
+<button>
+Partner Login
+</button>
+
+</div>
+
+<div class="portal-card">
+
+<h3>Admin Dashboard</h3>
+
+<ul>
+<li>Employee Management</li>
+<li>Attendance Approval</li>
+<li>Salary Management</li>
+<li>Reports</li>
+</ul>
+
+<button>
+Admin Login
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section class="about">
+
+<div class="about-text">
+
+<h2>
+About Us
+</h2>
+
+<p>
+Talent Bridge HR Solutions Pvt. Ltd. is a professional recruitment and manpower service provider company. We provide recruitment services, staffing support, employee management, and HR outsourcing solutions across various industries.
+</p>
+
+</div>
+
+<div class="about-image">
+
+<img src="https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=1200">
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact">
+
+<div class="section-title">
+<h2 style="color:#fff;">Contact Us</h2>
+</div>
+
+<div class="contact-grid">
+
+<div class="contact-box">
+
+<h3>Office Address</h3>
+
+<p>
+Samda Chowk, NH 106
+</p>
+
+<p>
+Post Office – Sahewan
+</p>
+
+<p>
+District – Supaul, Bihar – 854338
+</p>
+
+</div>
+
+<div class="contact-box">
+
+<h3>Contact Details</h3>
+
+<p>
+Phone: +91 8434299308
+</p>
+
+<p>
+WhatsApp: +91 8434299308
+</p>
+
+<p>
+Email: talentbridgehrsindia@gmail.com
+</p>
+
+<p>
+Website: www.talentbridgehrs.com
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<p>
+© 2026 Talent Bridge HR Solutions Pvt. Ltd. All Rights Reserved.
+</p>
+
+</footer>
+
+</body>
+</html>
